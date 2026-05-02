@@ -1,0 +1,233 @@
+[2026-03-13T19:01:42.206Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:01:42.336Z] ERROR: Invalid namespace specified: /greencart.products
+
+[2026-03-13T19:02:19.424Z] ERROR: Invalid namespace specified: /greencart.users
+
+[2026-03-13T19:02:35.375Z] ERROR: Invalid namespace specified: /greencart.users
+
+[2026-03-13T19:02:43.779Z] ERROR: Invalid namespace specified: /greencart.users
+
+[2026-03-13T19:07:35.513Z] ERROR: User not found
+
+[2026-03-13T19:07:36.739Z] ERROR: User not found
+
+[2026-03-13T19:07:37.553Z] ERROR: User not found
+
+[2026-03-13T19:27:24.111Z] ERROR: 90550000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:c:\ws\deps\openssl\openssl\ssl\record\rec_layer_s3.c:1605:SSL alert number 80
+
+
+[2026-03-13T19:41:17.513Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:41:54.518Z] ERROR: User not found
+
+[2026-03-13T19:45:09.925Z] ERROR: User not found
+
+[2026-03-13T19:47:20.833Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:47:43.745Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:52:18.346Z] ERROR: User not found
+
+[2026-03-13T19:53:16.048Z] ERROR: User not found
+
+[2026-03-13T19:53:40.143Z] ERROR: User not found
+
+[2026-03-13T19:54:13.889Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:55:03.745Z] ERROR: User not found
+
+[2026-03-13T19:55:36.725Z] ERROR: User not found
+
+[2026-03-13T19:55:54.602Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:56:55.368Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T19:57:17.788Z] ERROR: User not found
+
+[2026-03-13T19:57:54.963Z] ERROR: User not found
+
+[2026-03-13T20:02:57.872Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:03:40.577Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:04:00.693Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:04:31.946Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:05:04.944Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:05:06.792Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:05:07.688Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:05:28.654Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:05:59.223Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:07:52.273Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:08:30.857Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:09:46.207Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:10:21.175Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:11:19.650Z] ERROR: Invalid seller credentials
+
+[2026-03-13T20:16:48.089Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:16:48.322Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:16:48.361Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:16:48.727Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:20:20.045Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:20:20.149Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:21:06.410Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:21:06.623Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:21:55.489Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:21:55.568Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:29:46.482Z] ERROR: User not found
+
+[2026-03-13T20:35:27.001Z] ERROR: Forbidden: For Seller only, you're not authorized to access this
+
+[2026-03-13T20:36:24.054Z] ERROR: Forbidden: For Seller only, you're not authorized to access this
+
+[2026-03-13T20:36:41.865Z] ERROR: Forbidden: For Seller only, you're not authorized to access this
+
+[2026-03-13T20:42:43.750Z] ERROR: User not found
+
+[2026-03-13T20:51:50.488Z] ERROR: The field 'email' is missing or invalid. Please provide a valid value.
+
+[2026-03-13T20:59:09.728Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T20:59:09.754Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T21:07:35.543Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T21:07:35.797Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T21:07:36.704Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T21:07:36.767Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-13T21:08:50.168Z] ERROR: User not found
+
+[2026-03-14T08:12:24.308Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T08:12:24.731Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T08:20:17.718Z] ERROR: Invalid seller credentials
+
+[2026-03-14T08:43:28.997Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T08:43:29.101Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T09:42:14.167Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T09:42:14.219Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T09:42:26.791Z] ERROR: User not found
+
+[2026-03-14T09:45:02.908Z] ERROR: User not found
+
+[2026-03-14T09:45:26.473Z] ERROR: User not found
+
+[2026-03-14T09:46:05.789Z] ERROR: User not found
+
+[2026-03-14T09:49:48.330Z] ERROR: User not found
+
+[2026-03-14T09:50:50.605Z] ERROR: User not found
+
+[2026-03-14T09:51:07.207Z] ERROR: User not found
+
+[2026-03-14T09:51:27.096Z] ERROR: User not found
+
+[2026-03-14T09:51:27.756Z] ERROR: User not found
+
+[2026-03-14T09:51:27.891Z] ERROR: User not found
+
+[2026-03-14T09:51:28.062Z] ERROR: User not found
+
+[2026-03-14T09:51:28.224Z] ERROR: User not found
+
+[2026-03-14T09:51:28.389Z] ERROR: User not found
+
+[2026-03-14T09:51:28.610Z] ERROR: User not found
+
+[2026-03-14T09:54:02.295Z] ERROR: User not found
+
+[2026-03-14T10:05:34.452Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T10:05:34.511Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T10:05:45.215Z] ERROR: User not found
+
+[2026-03-14T10:05:52.256Z] ERROR: User not found
+
+[2026-03-14T10:08:37.447Z] ERROR: User not found
+
+[2026-03-14T10:08:38.587Z] ERROR: User not found
+
+[2026-03-14T10:09:01.121Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T10:09:01.185Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T10:09:42.594Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T10:09:42.644Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T10:10:02.565Z] ERROR: User not found
+
+[2026-03-14T10:10:49.857Z] ERROR: bcrypt is not defined
+
+[2026-03-14T10:14:08.439Z] ERROR: Invalid credentials
+
+[2026-03-14T10:27:44.047Z] ERROR: Forbidden: For Seller only, you're not authorized to access this
+
+[2026-03-14T10:34:23.155Z] ERROR: read ECONNRESET
+
+[2026-03-14T10:48:50.407Z] ERROR: Forbidden: For Seller only, you're not authorized to access this
+
+[2026-03-14T10:52:37.700Z] ERROR: Invalid seller credentials
+
+[2026-03-14T10:52:52.222Z] ERROR: Invalid seller credentials
+
+[2026-03-14T10:53:20.783Z] ERROR: Invalid seller credentials
+
+[2026-03-14T10:53:35.492Z] ERROR: Invalid seller credentials
+
+[2026-03-14T10:53:37.249Z] ERROR: Invalid seller credentials
+
+[2026-03-14T10:53:46.714Z] ERROR: Invalid seller credentials
+
+[2026-03-14T10:53:47.226Z] ERROR: Invalid seller credentials
+
+[2026-03-14T11:46:13.580Z] ERROR: undefined
+
+[2026-03-14T14:01:00.381Z] ERROR: User not found
+
+[2026-03-14T14:01:10.630Z] ERROR: User not found
+
+[2026-03-14T14:03:12.737Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T15:02:04.042Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T15:02:04.101Z] ERROR: Not authenticated, token missing, please login to access this
+
+[2026-03-14T16:29:58.297Z] ERROR: User not found
+
+[2026-03-14T16:30:05.985Z] ERROR: User not found
+
+[2026-03-14T16:34:46.552Z] ERROR: The field '0' is missing or invalid. Please provide a valid value.
+
+[2026-03-14T16:34:53.214Z] ERROR: The field '0' is missing or invalid. Please provide a valid value.
+
