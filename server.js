@@ -21,16 +21,22 @@ connectDB().catch(console.error);
 connectCloudinary().catch(console.error);
 
 // Allow multiple origins
-const allowedOrigins = process.env.FRONTEND_URL ? [process.env.FRONTEND_URL] : ["http://localhost:5173", "http://localhost:3000"];
+const allowedOrigins = process.env.FRONTEND_URL
+  ? process.env.FRONTEND_URL.split(",").map((url) => url.trim())
+  : ["http://localhost:5173", "http://localhost:3000"];
 
 // Middlewares
 app.use(morgan("dev"));
 app.use(express.json());
 app.use(cookieParser());
-app.use(cors({
-  origin: ["https://grocart-aws.vercel.app"],
-  credentials: true
-}));
+app.use(
+  cors({
+    origin: allowedOrigins,
+    credentials: true,
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+  }),
+);
 
 app.get("/", (req, res) => res.send("API is Working"));
 app.use("/api/user", userRouter);
@@ -43,7 +49,5 @@ app.use("/api/order", orderRouter);
 app.use(errorHandler);
 
 app.listen(port, "0.0.0.0", () => {
-    console.log(
-        `Server running on port ${port} `
-    );
+  console.log(`Server running on port ${port} `);
 });
