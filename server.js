@@ -22,7 +22,9 @@ connectCloudinary().catch(console.error);
 
 // Allow multiple origins
 const allowedOrigins = process.env.FRONTEND_URL
-  ? process.env.FRONTEND_URL.split(",").map((url) => url.trim())
+  ? process.env.FRONTEND_URL.split(",")
+      .map((url) => url.trim())
+      .filter(Boolean)
   : ["http://localhost:5173", "http://localhost:3000"];
 
 // Middlewares
@@ -31,7 +33,13 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
   cors({
-    origin: allowedOrigins,
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.includes(origin)) {
+        callback(null, true);
+      } else {
+        callback(new Error("Not allowed by CORS"));
+      }
+    },
     credentials: true,
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
